@@ -1,0 +1,123 @@
+:root{color-scheme:dark;--ice:#6cecff;--night:#07132d;--gold:#ffdf92;--lav:#b99bff;--mint:#78ffcf}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 48% -14%,#314990 0,transparent 58%),radial-gradient(ellipse at 103% 64%,#332055,transparent 48%),#07122a;color:#ecf7ff;font:16px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid #9df9ff;outline-offset:3px}
+[hidden]{display:none!important}
+.escape-topnav{position:sticky;z-index:20;top:0;background:#091831ef;border-bottom:1px solid #55d9f687;box-shadow:0 12px 30px #010817a8;backdrop-filter:blur(16px);min-height:76px;padding:13px max(3%,calc((100vw - 1300px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px}
+.escape-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.escape-logo-mark{width:44px;height:44px;display:grid;place-items:center;border:2px solid #70efff;border-radius:13px;font-size:23px;background:#082a54;box-shadow:0 0 15px #36d9ff55}
+.escape-logo b{display:block;font-size:clamp(18px,2.1vw,25px);line-height:1.04;letter-spacing:-.04em}
+.escape-logo b span{color:#65eeff}
+.escape-logo small{display:block;font-size:11px;color:#b9d1ec}
+.escape-back{padding:9px 16px;border:1px solid #5ae6ff;border-radius:13px;background:#164e78;color:#e5faff;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 0 16px #2ee8ff44}
+.escape-page{width:min(1360px,94%);margin:0 auto;padding:24px 0 95px}
+.escape-banner{position:relative;overflow:hidden;border:2px solid #85edff91;border-radius:28px;min-height:300px;padding:43px 44px;background:linear-gradient(95deg,#07152de6,#0b1c48c4 48%,#171d577c),url('assets/3d/level-1.webp') 85% 47%/cover no-repeat;box-shadow:0 23px 57px #01041399,0 0 30px #249eff53}
+.escape-banner:after{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.8px),radial-gradient(#a7ecff 1.5px,transparent 2.5px);background-size:120px 130px,190px 160px;background-position:10px 20px,80px 40px;opacity:.38;animation:escapeSnow 21s linear infinite}
+.escape-banner-content{position:relative;z-index:2;max-width:780px}
+.escape-topline{display:inline-block;color:#fff4b6;border:1px solid #ffd78b88;background:#603a4fb5;padding:6px 13px;border-radius:99px;font-size:11px;font-weight:900;letter-spacing:.13em}
+.escape-banner h1{font-size:clamp(43px,6.3vw,87px);line-height:.96;letter-spacing:-.065em;margin:19px 0 13px;text-shadow:0 7px 15px #02061f}
+.escape-banner h1 span{color:#77f8ff;text-shadow:0 0 22px #4cdafc99}
+.escape-banner p{max-width:640px;font-size:clamp(14px,1.5vw,19px);color:#e5ecff;font-weight:580;text-shadow:0 3px 8px #000b}
+.escape-banner-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.escape-banner-badges span{background:#071d43d9;border:1px solid #92ddff8c;border-radius:12px;font-size:12px;font-weight:780;padding:8px 12px}
+.escape-star{position:absolute;font-size:40px;color:#ffdc91;right:5%;top:12%;filter:drop-shadow(0 0 13px #ffe2af);animation:escapeTwinkle 3s ease-in-out infinite}
+.escape-snowline{height:6px;background:linear-gradient(90deg,transparent,#95e7ff,#ffe5a0,#af99ff,transparent);filter:blur(1px);margin:18px 0}
+.escape-intro{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:27px 0 12px}
+.escape-intro h2{margin:0;font-size:clamp(27px,3vw,38px);letter-spacing:-.04em}
+.escape-intro p{margin:2px 0;color:#c3d6f1;font-size:13px}
+.escape-progress{min-width:105px;border:1px solid #64cdf2;border-radius:12px;background:#12386a;padding:10px 13px;font-size:12px;font-weight:850;color:#c5faff;text-align:center}
+.escape-master-meter,.escape-meter{overflow:hidden;background:#081c3e;border:1px solid #648cb9;border-radius:99px;height:12px}
+.escape-master-meter>i,.escape-meter>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4fdce8,#f5c773);border-radius:99px;box-shadow:0 0 13px #64e6ff;transition:width .25s ease}
+.escape-rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:23px 0 24px}
+.escape-room-card{--theme:#69efff;min-width:0;overflow:hidden;border-radius:23px;border:2px solid var(--theme);background:linear-gradient(155deg,#1d3c68,#13244a 62%,#122244);box-shadow:0 19px 32px #0009,0 0 22px color-mix(in srgb,var(--theme),transparent 65%);transition:transform .2s,box-shadow .2s}
+.escape-room-card:hover{transform:translateY(-7px);box-shadow:0 27px 42px #000b,0 0 28px color-mix(in srgb,var(--theme),transparent 48%)}
+.escape-purple{--theme:#c39bff}.escape-mint{--theme:#83ffd8}.escape-cyan{--theme:#69ecff}
+.escape-room-art{height:216px;background-size:cover;background-position:center;position:relative;overflow:hidden}
+.escape-room-art:after{content:'✦  ✧  ✦';position:absolute;right:13px;top:10px;color:#ffecbc;letter-spacing:15px;opacity:.8;text-shadow:0 0 12px #fff}
+.escape-room-id{position:absolute;left:15px;top:14px;z-index:1;background:#0b2048c9;border:1px solid var(--theme);border-radius:9px;padding:6px 10px;font-size:11px;letter-spacing:.12em;font-weight:880;color:#e8faff}
+.escape-room-sigil{position:absolute;bottom:15px;right:18px;z-index:1;font-size:49px;color:var(--theme);filter:drop-shadow(0 0 15px var(--theme))}
+.escape-room-info{display:flex;flex-direction:column;min-height:288px;padding:19px 19px 20px}
+.escape-room-label{color:var(--theme);font-size:11px;font-weight:900;letter-spacing:.13em}
+.escape-room-info h2{font-size:clamp(22px,2.1vw,29px);line-height:1.13;margin:6px 0 9px;letter-spacing:-.03em}
+.escape-room-info p{color:#d5e7ff;font-size:13px;line-height:1.5;flex:1;margin:0 0 22px}
+.escape-room-progress{display:flex;align-items:center;gap:8px;margin-bottom:12px;color:#c8e8f2;font-size:12px;font-weight:850}
+.escape-room-progress .escape-meter{flex:1;height:10px}
+.escape-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(120deg,#65effb,#b3f5ff);border:0;border-radius:14px;box-shadow:inset 0 1px #fff9,0 7px 17px #0009;color:#092341;font-size:14px;font-weight:900;padding:12px 16px;text-decoration:none;min-height:45px}
+.escape-button:hover:not(:disabled){filter:brightness(1.09);transform:translateY(-1px)}
+.escape-room-card.escape-purple .escape-button{background:linear-gradient(120deg,#b99eff,#edc7ff)}
+.escape-room-card.escape-mint .escape-button{background:linear-gradient(120deg,#75ffd4,#b0ffe6)}
+.escape-room-progress .escape-meter i{background:var(--theme)}
+.escape-footer-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:15px 0;color:#ddedff;font-size:13px}
+.escape-footer-links a{border:1px solid #547da3;border-radius:10px;background:#112c54;padding:8px 12px}
+.escape-footer-links a:hover{border-color:#72e8ff}
+.escape-close-banner{border:2px solid #96ebfb;border-radius:25px;padding:55px 25px;text-align:center;background:radial-gradient(circle at 50% 30%,#315187,#111d3d)}
+.escape-close-banner h1{font-size:clamp(35px,5vw,63px)}
+.escape-game-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0}
+.escape-backroom{background:transparent;color:#8ef6ff;border:0;text-decoration:underline;text-underline-offset:4px;padding:8px 0;font-weight:800}
+.escape-room-number{color:#f5d894;border:1px solid #b1a1b0;background:#1f2450;border-radius:99px;padding:7px 14px;font-size:11px;font-weight:900;letter-spacing:.15em}
+.escape-current-room{margin:6px 0 18px;font-size:clamp(26px,3vw,40px);line-height:1.1;letter-spacing:-.035em}
+.escape-chapter-progress{display:flex;align-items:center;gap:12px;margin:15px 0 28px}
+.escape-step{height:47px;width:47px;border-radius:15px;border:1px solid #628db7;background:#1b3663;color:#b8d5ef;font-weight:900;font-size:17px}
+.escape-step.current{border:2px solid #7df2ff;background:#136a9f;color:white;box-shadow:0 0 19px #48dfff77}
+.escape-step.completed{border-color:#7ef4ca;background:#1d6a64;color:#c6ffeb}
+.escape-step:disabled{opacity:.42;cursor:not-allowed}
+.escape-task-card{position:relative;border:2px solid #6fa7d3;border-radius:25px;max-width:930px;margin:auto;padding:clamp(21px,4vw,40px);box-shadow:0 25px 48px #0009;background:radial-gradient(circle at 96% 0%,#395ba85e,transparent 40%),linear-gradient(145deg,#172e5c,#171d44)}
+.escape-mission-header{position:relative;padding-right:70px}
+.escape-overline{font-size:11px;font-weight:900;letter-spacing:.15em;color:#93f4ff}
+.escape-mission-icon{position:absolute;top:0;right:4px;width:60px;height:60px;border-radius:19px;display:grid;place-items:center;border:1px solid #9cf0ff;background:#17477a;box-shadow:0 0 17px #39c9f96f;font-size:34px}
+.escape-mission-header h2{font-size:clamp(27px,3.8vw,42px);line-height:1.1;letter-spacing:-.035em;margin:10px 0}
+.escape-story{color:#e0eafd;line-height:1.6;margin:11px 0 26px;max-width:760px}
+.escape-puzzle{border:1px solid #679acc;border-radius:18px;background:#102247bd;padding:23px}
+.escape-puzzle h3{font-size:clamp(18px,2vw,24px);margin:0 0 19px;line-height:1.4}
+.escape-choices{display:grid;gap:11px}
+.escape-choice{display:flex;gap:12px;text-align:left;align-items:flex-start;width:100%;padding:14px 15px;background:linear-gradient(110deg,#223d6e,#1b2f59);border:1px solid #5c86b4;border-radius:14px;color:#eaf5ff;transition:transform .15s,background .15s;font-size:14px}
+.escape-choice:not(.chosen):hover{border-color:#82e7fd;transform:translateX(3px)}
+.escape-choice.chosen{border:2px solid #79f4ff;padding:13px 14px;background:#245780;box-shadow:0 0 15px #5fefff40}
+.escape-choice-indicator{display:grid;place-items:center;min-width:29px;height:29px;padding:2px;border-radius:9px;border:1px solid #a4d5ef;color:#a6f9ff;font-weight:900;background:#0c1e40}
+.escape-choice.chosen .escape-choice-indicator{background:#4bd5f7;color:#091c3a;border-color:#a2efff}
+.escape-label{display:block;margin:23px 0 8px;font-size:13px;font-weight:830;color:#bbf6fc}
+#escape-why,.escape-answer{width:100%;border:1px solid #729ec3;border-radius:12px;background:#081a3b;color:white;padding:13px 15px;font-size:15px}
+#escape-why:focus,.escape-answer:focus{border-color:#8bf9ff;outline:2px solid #68dbfb;outline-offset:2px}
+.escape-reference{padding:10px 15px;border:1px solid #7b8cbc;border-radius:11px;background:#1e3060;color:#d9ebff;font-size:13px}
+.escape-terminal{overflow:auto;white-space:pre-wrap;word-break:break-word;background:#06132e;color:#aef7da;border:1px solid #388aab;border-radius:15px;padding:19px;font:clamp(14px,1.7vw,21px)/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;box-shadow:inset 0 4px 15px #0009}
+.escape-table-wrap{overflow:auto;margin:15px 0 19px}
+.escape-table{border-collapse:separate;border-spacing:0;width:100%;border-radius:13px;overflow:hidden;border:1px solid #6c93c1;font-size:14px}
+.escape-table th{text-align:left;background:#2c5188;padding:11px;color:#d3fbff}
+.escape-table td{background:#192f55;border-top:1px solid #456b9a;padding:11px;color:#f1f8ff}
+.escape-table tbody tr:nth-child(even) td{background:#142749}
+.escape-instruction{font-size:13px;color:#c5e0f9}
+.escape-sortable{display:grid;gap:9px}
+.escape-sort-row{display:flex;align-items:center;gap:13px;min-height:65px;background:#21385f;border:1px solid #5c83ad;border-radius:12px;padding:10px 12px}
+.escape-sort-row>strong{color:#9eebff}
+.escape-sort-row>span{flex:1;font-size:13px}
+.escape-sort-row>div{display:flex;gap:7px}
+.escape-sort-row button{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;border:1px solid #9ed5f6;background:#174b82;color:white;font-size:20px}
+.escape-sort-row button:disabled{opacity:.3;cursor:default}
+.escape-actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:23px 0 12px}
+.escape-hint-button{background:#362c64;border:1px solid #b597ff;border-radius:12px;color:#f0dfff;padding:11px 17px;font-weight:800}
+.escape-hint-button:hover{background:#514081}
+.escape-notice{margin:16px 0 0;padding:13px 16px;border-radius:11px;font-size:14px;border:1px solid #f2ad8b}
+.escape-notice-warn{background:#63354a;color:#fff1e9}
+.escape-notice-good{background:#1b544c;color:#c1ffe4;border-color:#77efd3}
+.escape-next-button{background:linear-gradient(120deg,#6ff6cf,#a9ffe6);border:0;border-radius:12px;padding:12px 22px;font-weight:900;color:#08243c;margin-top:15px}
+.escape-success{border-color:#5aefc5;box-shadow:0 0 30px #5af5c66b}
+.escape-win{text-align:center;padding:30px}
+.escape-win-icon{font-size:80px;filter:drop-shadow(0 6px 14px #ffe5a288)}
+.escape-win h2{font-size:clamp(29px,4vw,43px);margin:9px 0;color:#fff1c8}
+.escape-win p{color:#d9efff}
+.escape-secret{display:inline-block;padding:12px 36px;background:#082249;border:2px solid #ffe3a2;border-radius:15px;box-shadow:0 0 19px #ffdb897b;margin:10px 0 23px;font-size:clamp(39px,5vw,65px);font-weight:950;letter-spacing:.19em;color:#fff1b7}
+.escape-finale{text-align:center;margin:30px 0 20px;padding:27px;border:2px solid #f6db8d;border-radius:21px;background:radial-gradient(ellipse at 50% 0,#4664a7,#162a57 70%);box-shadow:0 0 30px #ffd17a3d}
+.escape-finale h2{font-size:30px;margin:5px 0 13px}
+.escape-final-stars{color:#ffe0a2;font-size:26px;letter-spacing:.6em}
+.escape-final-badges{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
+.escape-final-badges span{padding:9px 12px;border:1px solid #f1dfab;border-radius:11px;color:#ffefd0;background:#30385e;font-size:12px;font-weight:850}
+.escape-final-phrase{font-size:24px;color:#fce0a4;font-weight:950;letter-spacing:.1em}
+@keyframes escapeSnow{from{background-position:10px 20px,80px 40px}to{background-position:10px 800px,80px 600px}}
+@keyframes escapeTwinkle{0%,100%{opacity:.6;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
+@media(max-width:980px){.escape-rooms{grid-template-columns:repeat(2,minmax(0,1fr))}.escape-banner{background-position:64% center}.escape-room-info{min-height:265px}}
+@media(max-width:670px){.escape-page{width:94%}.escape-banner{min-height:320px;padding:26px 21px;background:linear-gradient(180deg,#07152ce6,#0b1c48dd 54%,#10194a44),url('assets/3d/level-1.webp') 65% 48%/cover no-repeat}.escape-banner h1{font-size:44px}.escape-banner p{font-size:14px}.escape-topnav{padding:9px 3%;min-height:70px}.escape-logo small{font-size:10px}.escape-back{font-size:12px;padding:8px}.escape-rooms{grid-template-columns:1fr}.escape-intro{align-items:flex-start}.escape-intro h2{font-size:26px}.escape-room-info{min-height:0}.escape-room-info p{min-height:62px}.escape-room-art{height:185px}.escape-task-card{padding:16px}.escape-mission-header{padding-right:53px}.escape-mission-icon{width:45px;height:45px;font-size:24px}.escape-puzzle{padding:14px}.escape-sort-row{gap:7px}.escape-sort-row>span{font-size:12px}.escape-sort-row button{width:31px;height:31px}.escape-actions>*{flex:1}.escape-step{width:42px;height:42px}.escape-chapter-progress{gap:8px}.escape-choice{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
