@@ -92,5 +92,5 @@ const check=$('escape-check');if(check)check.disabled=true;
 }
 function nextStage(){if(activeRoom===null)return;const s=activeStage;if(s>=5){showLobby();return}if(!isDone(activeRoom,s)){showNotice('Du skal løse denne mission, før du går videre.');return}renderStage(Math.min(s+1,5));}
 function seasonTick(){if(!escapeOpenAt()){showClosed();return}if($('escape-app').hidden)showPage();}
-function initEscape(){showPage();seasonTick();setInterval(seasonTick,30000)}
+function initEscape(){showPage();if(escapeOpenAt()&&typeof window!=='undefined'&&window.location){const slug=new URLSearchParams(window.location.search).get('room');const found=ESCAPE_ROOMS.findIndex(room=>room.id===slug);if(found>=0)enterRoom(found)}seasonTick();setInterval(seasonTick,30000)}
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEscape);else initEscape()}
