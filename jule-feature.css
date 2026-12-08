@@ -26,3 +26,15 @@
 @media(max-width:850px){.holiday-rooms{grid-template-columns:1fr}.holiday-room{min-height:145px}.holiday-room-photo{background-position:center 30%}}
 @media(max-width:600px){#christmas-feature.holiday-lab{padding:16px}.holiday-hero-mark{font-size:36px}.holiday-lab-head h2{font-size:29px}.holiday-room{min-height:165px}.holiday-room-content h3{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.holiday-room{transition:none!important}}
+
+/* Animated holiday decorations inside the home Christmas hub */
+#christmas-feature.holiday-lab{isolation:isolate;padding-top:37px}
+.holiday-glitter{position:absolute;top:2px;left:8px;right:8px;height:40px;display:flex;justify-content:space-around;align-items:flex-start;z-index:5;pointer-events:none}
+.holiday-wire{position:absolute;top:-21px;left:-3%;width:106%;height:43px;border-bottom:3px solid #ffe4a480;border-radius:0 0 50% 50%}
+.holiday-bulb{z-index:1;position:relative;width:11px;height:15px;margin-top:12px;border-radius:48% 48% 57% 57%;background:var(--jcolor);box-shadow:0 0 11px 3px var(--jcolor),0 0 18px 4px var(--jcolor);animation:holidayBlink 3.2s ease-in-out infinite;animation-delay:var(--jdelay)}
+.holiday-bulb:before{content:'';position:absolute;left:2px;top:-5px;width:7px;height:6px;border-radius:2px;background:#a5bbbf}
+.holiday-snow{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.holiday-snow>span{position:absolute;top:-25px;left:var(--x);width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 8px #f4ffff;opacity:.85;animation:holidaySnow var(--dur) linear infinite;animation-delay:var(--delay)}
+@keyframes holidayBlink{0%,100%{opacity:.55;filter:brightness(.5);transform:scale(.8)}40%{opacity:1;filter:brightness(1.6);transform:scale(1.15)}}
+@keyframes holidaySnow{0%{transform:translateY(-20px);opacity:0}12%{opacity:.8}90%{opacity:.8}100%{transform:translate3d(35px,440px,0);opacity:0}}
+@media(prefers-reduced-motion:reduce){.holiday-bulb,.holiday-snow>span{animation:none!important}}
