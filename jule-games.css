@@ -1,0 +1,20 @@
+
+.jule-minigame{margin:0 0 23px;padding:17px;border-radius:17px;border:1px solid #68cbe2;background:radial-gradient(circle at 97% 5%,#4763ad4f,transparent 58%),linear-gradient(145deg,#172e5c,#10254c);box-shadow:0 12px 21px #0006,inset 0 1px #ffffff3d}
+.jule-room-purple .jule-minigame{border-color:#bca2ff;background:linear-gradient(140deg,#342762,#1a2851)}.jule-room-mint .jule-minigame{border-color:#8bfbd1;background:linear-gradient(145deg,#184f57,#1a3156)}
+.minigame-title{color:#c3faff;font-weight:900;font-size:12px;letter-spacing:.11em;margin:0 0 12px}
+.jule-drone-buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.jule-drone{background:linear-gradient(135deg,#29558b,#122b57);border:1px solid #6aa9d3;border-radius:13px;color:#e5faff;padding:11px 6px;font-size:13px;font-weight:840;display:grid;place-items:center;gap:6px;transition:transform .18s,filter .18s}
+.jule-drone span{font-size:30px}.jule-drone:hover{transform:translateY(-3px);filter:brightness(1.2)}
+.jule-drone.selected{border:2px solid #7dffe3;background:#216b72;color:white;box-shadow:0 0 16px #71f6d14d}
+.jule-game-output{margin:12px 0 0;border-radius:10px;background:#0b1c3e;padding:12px;color:#d4f4ff;font-size:13px}
+.jule-dial{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.jule-dial>button{width:53px;height:53px;flex-shrink:0;border:2px solid #ffdc99;border-radius:13px;background:linear-gradient(145deg,#62437d,#334773);box-shadow:0 4px 11px #0008;color:#fff4d4;font-size:20px;font-weight:900}
+.jule-cipher-middle{border:2px solid #a48aff;box-shadow:0 0 25px #c08aff67;flex:1;min-width:0;border-radius:13px;background:#091c43;padding:9px 10px;text-align:center}
+.jule-cipher-middle span{display:block;color:#c3afff;font:750 11px system-ui,sans-serif;letter-spacing:.08em;margin-bottom:3px}
+.jule-cipher-middle strong{font:900 clamp(19px,3vw,31px)/1.4 ui-monospace,Consolas,monospace;letter-spacing:.14em;color:#e8fff5;word-break:break-all;text-shadow:0 0 13px #62ffe2}
+.jule-dial-caption{font-size:12px;color:#d3d5ff;margin:11px 0 0}
+.jule-code-console{background:#06162e;border:1px solid #5ec8cc;border-radius:13px;padding:14px;box-shadow:inset 0 5px 13px #0009}
+#jule-run-status{font:750 clamp(14px,2vw,20px)/1.4 ui-monospace,Consolas,monospace;color:#93ffe5}
+.jule-code-leds{display:flex;gap:13px;margin-top:12px}.jule-code-leds span{width:29px;height:29px;border:1px solid #4f8391;border-radius:50%;display:grid;place-items:center;background:#122d43;color:#68b8b0}.jule-code-leds .lit{background:#3dda9d;color:#073c33;box-shadow:0 0 12px #81ffe0}
+.jule-run-button,.jule-reset-button{margin:12px 10px 0 0;border:1px solid #7bf8d3;border-radius:11px;padding:10px 14px;background:#17565c;color:#e5fffa;font-weight:850}.jule-reset-button{border-color:#a6c1ed;background:#273962}
+@media(max-width:600px){.jule-minigame{padding:11px}.jule-drone-buttons{gap:5px}.jule-drone{font-size:11px}.jule-dial>button{width:42px;height:48px}}
