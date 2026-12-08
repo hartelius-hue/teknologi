@@ -1,0 +1,49 @@
+/* Julemagic i alle rum og opgaver: originalt illustreret vinterunivers, levende lys og sne. */
+.escape-topnav{padding-right:clamp(8px,2.4vw,25px)}
+.jule-sound-control{display:flex;flex-direction:column;align-items:flex-end;gap:3px;margin-left:auto}
+#jule-music-toggle{background:linear-gradient(125deg,#744061,#324b85);color:#fff3dc;border:1px solid #ffd391;border-radius:12px;padding:10px 15px;font-size:12px;font-weight:900;box-shadow:0 6px 15px #0007,0 0 15px #ffcf7e44;white-space:nowrap;transition:filter .15s,transform .15s}
+#jule-music-toggle:hover{filter:brightness(1.15);transform:translateY(-2px)}
+#jule-music-toggle[aria-pressed=true]{background:linear-gradient(135deg,#346d70,#27567f);border-color:#68fdce;box-shadow:0 0 17px #68fdce7d}
+#jule-music-info{font-size:10px;color:#c5d5ef;line-height:1.2;text-align:right;max-width:170px}
+.jule-snowfall{position:fixed;inset:0;z-index:11;overflow:hidden;pointer-events:none}
+.snow-speck{position:absolute;left:var(--left);top:-30px;height:var(--size);width:var(--size);border-radius:50%;background:#fff;box-shadow:0 0 7px #c0f6ff,0 0 12px #fff9;opacity:.76;animation:juleFall var(--duration) linear infinite;animation-delay:var(--delay)}
+@keyframes juleFall{0%{transform:translate3d(0,-25px,0);opacity:0}10%{opacity:.85}85%{opacity:.85}100%{transform:translate3d(var(--drift),calc(100vh + 70px),0);opacity:0}}
+.fairy-chain{position:absolute;z-index:5;pointer-events:none;left:0;right:0;top:3px;display:flex;justify-content:space-around;align-items:flex-start;height:43px;padding:0 9px}
+.fairy-wire{position:absolute;inset:0;overflow:hidden}
+.fairy-wire:before{content:'';position:absolute;top:-23px;left:-3%;width:106%;height:44px;border-bottom:3px solid #d5af79aa;border-radius:0 0 50% 50%}
+.fairy-bulb{z-index:2;position:relative;display:block;width:11px;height:15px;margin-top:12px;border-radius:50% 50% 58% 58%;background:var(--bulb-color,#fffac6);box-shadow:0 0 8px 3px var(--bulb-color),0 0 21px 6px var(--bulb-color);animation:juleTwinkle 2.7s ease-in-out infinite;animation-delay:var(--bulb-delay)}
+.fairy-bulb:before{content:'';position:absolute;top:-5px;left:2px;right:2px;height:6px;border-radius:2px 2px 0 0;background:#617179;border:1px solid #bcc8ce}
+.fairy-cyan{--bulb-color:#69f7ff}.fairy-gold{--bulb-color:#fff1a7}.fairy-pink{--bulb-color:#ffa0c0}.fairy-mint{--bulb-color:#81ffc7}.fairy-violet{--bulb-color:#bca2ff}
+@keyframes juleTwinkle{0%,100%{filter:brightness(.38);opacity:.56;transform:scale(.81)}34%{filter:brightness(1.42);opacity:1;transform:scale(1.13)}67%{filter:brightness(.67);opacity:.7;transform:scale(.9)}}
+.escape-banner{isolation:isolate;border-color:#95dcff;box-shadow:0 20px 51px #000d,0 0 29px #67d9ff63;background:linear-gradient(95deg,#07152de6,#0b1c48c4 48%,#171d577c),url('assets/3d/level-1.webp') 85% 47%/cover no-repeat}
+.escape-banner .fairy-chain{z-index:4;top:0}
+.escape-banner .escape-banner-content{padding-top:18px}
+.escape-room-art{isolation:isolate}
+.escape-room-art .fairy-chain{top:0;z-index:6}
+.escape-room-art .fairy-bulb{height:11px;width:9px;margin-top:11px}
+.jule-mini-character{position:absolute;z-index:2;right:11px;top:42px;width:41%;height:94px;overflow:hidden;border:2px solid #d6f7ff;border-radius:11px;box-shadow:0 8px 21px #010619b7,0 0 16px #91e5ff7c;transform:rotate(5deg);background:#082744}
+.jule-mini-character img{width:100%;height:100%;object-fit:cover;object-position:center}
+.escape-task-card{overflow:hidden}
+.escape-task-card>.fairy-chain{z-index:6;top:0;left:0;right:0}
+.escape-task-card.jule-room-cyan{border-color:#6feafe;box-shadow:0 23px 49px #000b,0 0 25px #5feaff3b}
+.escape-task-card.jule-room-purple{border-color:#c8a9ff;box-shadow:0 23px 49px #000b,0 0 25px #ab82ff48}
+.escape-task-card.jule-room-mint{border-color:#85f8d3;box-shadow:0 23px 49px #000b,0 0 25px #5cf9c44c}
+.escape-task-card .jule-stage-scene{position:relative;height:clamp(190px,29vw,320px);margin:calc(-1 * clamp(21px,4vw,40px)) calc(-1 * clamp(21px,4vw,40px)) 25px;overflow:hidden;border-radius:23px 23px 0 0;background:#101a3c;border-bottom:2px solid #8ceafc;isolation:isolate}
+.jule-stage-scene:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#07142b00 10%,#111b4255 57%,#0d1d42dd 100%)}
+.jule-stage-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(1.15) contrast(1.05);transform:scale(1.04);animation:juleSceneDrift 13s ease-in-out infinite alternate}
+@keyframes juleSceneDrift{from{transform:scale(1.01) translateX(-.6%)}to{transform:scale(1.09) translateX(.6%)}}
+.jule-stage-caption{position:absolute;bottom:15px;left:19px;right:18px;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:5px}
+.jule-stage-caption span{color:#fff0ac;font-size:clamp(12px,1.3vw,16px);font-weight:950;letter-spacing:.13em;text-shadow:0 4px 8px #000}
+.jule-stage-caption small{font-size:11px;font-weight:650;color:#d4fcff;text-shadow:0 4px 7px #000}
+.jule-stage-dots{display:flex;justify-content:center;gap:15px;color:#ffe4a5;opacity:.82;font-size:19px;pointer-events:none;margin:-9px 0 8px}
+.escape-mission-header{padding-top:2px}
+.escape-puzzle{border-color:#7eadd4;box-shadow:inset 0 0 30px #1d5ca322}
+.escape-task-card.jule-room-purple .escape-puzzle{border-color:#a29ae5}
+.escape-task-card.jule-room-mint .escape-puzzle{border-color:#68d7bd}
+.escape-task-card.jule-room-purple .escape-mission-icon{border-color:#d1b3ff;background:#47306d;box-shadow:0 0 18px #b58aff77}
+.escape-task-card.jule-room-mint .escape-mission-icon{border-color:#9affdc;background:#186564;box-shadow:0 0 18px #6fffcc73}
+.escape-win-icon{animation:juleVictory 2.8s ease-in-out infinite}
+@keyframes juleVictory{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+@media(max-width:800px){.jule-stage-caption small{display:none}.jule-mini-character{width:30%;top:32px;height:77px}}
+@media(max-width:670px){.escape-topnav{flex-wrap:wrap}.jule-sound-control{margin-left:0}.jule-sound-control #jule-music-info{display:none}.escape-task-card .jule-stage-scene{margin:-16px -16px 21px;height:215px}.fairy-bulb{width:7px;height:11px;margin-top:9px}.fairy-chain{height:28px}.jule-mini-character{width:33%;height:75px;top:35px}}
+@media(prefers-reduced-motion:reduce){.snow-speck,.fairy-bulb,.jule-stage-scene img,.escape-win-icon{animation:none!important}}
