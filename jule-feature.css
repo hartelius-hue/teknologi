@@ -1,0 +1,28 @@
+/* December 2026: three Christmas escape rooms at the top of SkoleGPT Lab */
+#christmas-feature.holiday-lab{position:relative;display:none;margin:0 0 25px;border:2px solid #89dbff;border-radius:26px;overflow:hidden;padding:23px;background:radial-gradient(ellipse at 87% 2%,#637de77a,transparent 37%),linear-gradient(125deg,#0f2855,#1e315f 49%,#1d224d);box-shadow:0 20px 46px #000b,0 0 27px #4bd8fa45}
+.holiday-lab:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.8px);background-size:95px 110px;opacity:.16}
+.holiday-lab-head{position:relative;z-index:1;display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:16px}
+.holiday-kicker{display:inline-block;font-size:11px;letter-spacing:.15em;font-weight:900;color:#ffdea0}
+.holiday-lab-head h2{margin:4px 0 5px;font-size:clamp(28px,3.8vw,48px);letter-spacing:-.05em;line-height:1.04;color:#fff4e8}
+.holiday-lab-head h2 span{color:#7ef9ff}
+.holiday-lab-head p{font-size:13px;color:#dcf4ff;line-height:1.5;margin:6px 0 0;max-width:760px}
+.holiday-hero-mark{font-size:57px;filter:drop-shadow(0 6px 13px #40ffff65);white-space:nowrap}
+.holiday-rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;position:relative;z-index:1}
+.holiday-room{--holiday-color:#6bf3ff;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px;border:2px solid var(--holiday-color);border-radius:18px;overflow:hidden;background:#0b1c42;text-decoration:none;box-shadow:0 12px 21px #0106199c,0 0 16px #2e9eff54;transition:transform .2s,box-shadow .2s}
+.holiday-room:hover{transform:translateY(-5px);box-shadow:0 19px 30px #000b,0 0 25px var(--holiday-color)}
+.holiday-room.holiday-purple{--holiday-color:#c49bff}
+.holiday-room.holiday-mint{--holiday-color:#73facc}
+.holiday-room-photo{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.16)}
+.holiday-room-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#07112deb 0%,#0917358e 55%,#090f241b 100%)}
+.holiday-room-content{position:relative;padding:14px 14px 16px;z-index:1}
+.holiday-room-content span{font-size:10px;font-weight:900;color:var(--holiday-color);letter-spacing:.11em}
+.holiday-room-content h3{margin:3px 0 6px;font-size:clamp(18px,2vw,24px);line-height:1.12;color:#fff}
+.holiday-room-content p{margin:0;color:#e3f3ff;font-size:12px;line-height:1.4}
+.holiday-room-content strong{display:inline-block;margin-top:8px;font-size:12px;color:#e8ffff}
+.holiday-lab-footer{position:relative;z-index:1;margin-top:13px;display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.holiday-lab-footer p{margin:0;font-size:12px;color:#cde4ff}
+.holiday-lab-footer a{font-size:12px;display:inline-flex;align-items:center;gap:5px;border-radius:10px;border:1px solid #f2da9b;color:#ffefb5;background:#3f345d;padding:8px 11px;text-decoration:none;font-weight:850}
+.holiday-lab-footer a:hover{filter:brightness(1.15)}
+@media(max-width:850px){.holiday-rooms{grid-template-columns:1fr}.holiday-room{min-height:145px}.holiday-room-photo{background-position:center 30%}}
+@media(max-width:600px){#christmas-feature.holiday-lab{padding:16px}.holiday-hero-mark{font-size:36px}.holiday-lab-head h2{font-size:29px}.holiday-room{min-height:165px}.holiday-room-content h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.holiday-room{transition:none!important}}
